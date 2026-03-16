@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 80px;
+    
+  }
+
+    
+    .main_container{
+    display: grid;
+    grid-template-areas:
+    "daniel_ daniel_ jonathan_ kria_"
+    "harmon_ abrams_ abrams_ kria_"
+    ;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+    }
+  
+  .daniel{
+    grid-area: daniel_;
+background-color: rgb(55, 0, 128);
+padding: 35px;
+border-radius: 9px;
+color: white;
+border: skyblue 1px solid;
+height: auto;
+  }
+  .jonathan{
+    grid-area: jonathan_;
+    background-color: rgb(39, 38, 38);
+    padding: 35px;
+    border-radius: 9px;
+    color: white;
+    border: skyblue 1px solid;
+    height: auto;
+  }
+  .kria{
+    grid-area: kria_;
+    background-color: whitesmoke;
+padding: 35px;
+border-radius: 9px;
+color: rgb(102, 97, 97);
+border: skyblue 1px solid;
+height: auto;
+  }
+  .harmon{
+   grid-area: harmon_;
+   background-color: whitesmoke;
+   padding: 35px;
+   border-radius: 9px;
+   color: rgb(102, 97, 97);
+   border: skyblue 1px solid;
+   height: auto;
+  }
+  .abrams{
+    grid-area: abrams_;
+    background-color: rgb(24, 23, 23);
+    padding: 35px;
+    border-radius: 9px;
+    color: white;
+    border: skyblue 1px solid;
+    height: auto;
+  }
+  
+ .main_container small{
+  color: rgb(128, 122, 122);
+ }
+ .main_container q{
+  color:  rgb(128, 122, 122);
+ }
+
+ @media(max-width: 500px){
+
+  .main_container{
+   
+    grid-template-areas:
+    "daniel_"
+    "jonathan_"
+    "harmon_"
+    "abrams_"
+    "kria_"
+    ;
+    grid-template-columns: 1fr;
+  grid-template-rows: 70px 70px 1fr 40px 60px;
+ 
+  }
+
+ }
